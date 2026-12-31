@@ -24,7 +24,7 @@ I'm still learning how to build AI systems, and I share the experiments that sur
 
 **Can a model learn to chat and still follow the facts in a passage?** I trained a 49M-parameter transformer from scratch and compared two ways of teaching it to answer instructions. You can explore the architecture on a CPU in a few cells.
 
-[Source code](https://github.com/VyshnavMD/Grison) · [Run the notebook](https://colab.research.google.com/github/VyshnavMD/Grison/blob/main/Grison.ipynb) · [Read the experiment](https://github.com/VyshnavMD/Grison/blob/main/RESULTS.md)
+[Source code](https://github.com/VyshnavMD/Grison) · [Run on Kaggle](https://www.kaggle.com/code/daima0/grison-50m-inside-a-small-language-model) · [Run in Colab](https://colab.research.google.com/github/VyshnavMD/Grison/blob/main/Grison.ipynb) · [Read the experiment](https://github.com/VyshnavMD/Grison/blob/main/RESULTS.md)
 
 [![EVE · Distributed AI workers](assets/eve.svg)](https://github.com/E-V-E-Engine/eve-system-master)
 
