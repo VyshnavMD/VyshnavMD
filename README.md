@@ -1,6 +1,24 @@
 ![Vyshnav MD · Machine learning and distributed systems](assets/horizon.svg)
 
-I like finding out how much I can build on the hardware I have. My latest experiment is **Grison**, a small language model trained on free GPUs and tested on a laptop with 6 GB of VRAM.
+## Hey, I'm Vyshnav MD
+
+I'm a software developer and machine learning enthusiast. I've completed the BCA stage of my integrated MCA and I'm now working toward my master's.
+
+I like taking software I use every day apart to see how it works. Sometimes that means tweaking a Windows taskbar. Lately it's meant training a language model on free GPUs and figuring out why it can remember a cat's name but forget that it's a cat.
+
+I'm still learning how to build AI systems, and I share the experiments that surprise me. Away from the keyboard, I like reading and gaming.
+
+[![Email](assets/email.svg)](mailto:kannanvyshnav77@gmail.com) [![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/vyshnav-md) [![Hugging Face](assets/huggingface.svg)](https://huggingface.co/daima0) [![Kaggle](assets/kaggle.svg)](https://www.kaggle.com/daima0)
+
+## What I work with
+
+| Area | Languages and tools I've used |
+| --- | --- |
+| Machine learning | Python, PyTorch, Hugging Face, Kaggle |
+| Web and data | FastAPI, JavaScript, HTML, CSS, SQL, PostgreSQL, Firebase |
+| Development and games | Git, Docker, Godot |
+
+## Selected projects
 
 [![Grison · Small language models](assets/grison.svg)](https://github.com/VyshnavMD/Grison)
 
@@ -19,3 +37,7 @@ I like finding out how much I can build on the hardware I have. My latest experi
 **How do you connect a study question to the textbook?** BytLearn brings 79 chapters of biology, physics and chemistry into one study workspace. Its FastAPI backend retrieves relevant NCERT passages to ground answers.
 
 [Study workspace](https://github.com/ByteLearn-Team/bytelearn-frontend) · [Retrieval API](https://github.com/ByteLearn-Team/bytelearn-backend)
+
+---
+
+I'm interested in software development and applied ML opportunities. If you're working on small models or building tools for students, I'd love to hear from you at [kannanvyshnav77@gmail.com](mailto:kannanvyshnav77@gmail.com).
