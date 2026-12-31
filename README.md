@@ -2,6 +2,8 @@
 
 ## Hey, I'm Vyshnav MD
 
+[Visit my portfolio](https://vyshnavmd.github.io/) · [Explore my projects](https://vyshnavmd.github.io/#work)
+
 I'm a software developer and machine learning enthusiast. I've completed the BCA stage of my integrated MCA and I'm now working toward my master's.
 
 I like taking software I use every day apart to see how it works. Sometimes that means tweaking a Windows taskbar. Lately it's meant training a language model on free GPUs and figuring out why it can remember a cat's name but forget that it's a cat.
